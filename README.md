@@ -1,4 +1,8 @@
 # Production Process Optimization & Efficiency Analysis
+<img width="1907" height="916" alt="Screenshot 2026-12-12 121938" src="https://github.com/user-attachments/assets/a2a8e854-5495-438c-a94f-e337fe0d627a" />
+<img width="1901" height="873" alt="Screenshot 2026-12-12 122050" src="https://github.com/user-attachments/assets/f377fa2e-999b-455d-9d8a-4a67f523d6e9" />
+<img width="1920" height="855" alt="Screenshot 2026-12-12 122150" src="https://github.com/user-attachments/assets/cbed6f18-d7a4-41ec-ae2f-5e62f3c79f88" />
+<img width="1893" height="855" alt="Screenshot 2026-12-12 122247" src="https://github.com/user-attachments/assets/ac398007-3191-4475-a4f9-df28dcb643a2" />
 
 **Portfolio Project — Industrial Operations & Manufacturing Analytics**
 
