@@ -1,0 +1,111 @@
+production_date,production_stage,planned_quantity,actual_quantity,processing_time_min,downtime_min,rejected_units,primary_downtime_cause,scenario
+2026-10-01,Stage 1: Material Cutting,240,239,461,19,3,Scheduled blade check,Simulated_Improved
+2026-10-01,Stage 2: CNC Machining,240,226,450,30,4,Routine coolant filter check,Simulated_Improved
+2026-10-01,Stage 3: Heat Treatment,225,218,452,28,3,Scheduled quench check,Simulated_Improved
+2026-10-01,Stage 4: Grinding & Assembly,225,222,460,20,6,Quick-lock modular changeover,Simulated_Improved
+2026-10-01,Stage 5: Final Inspection,220,219,462,18,4,Scheduled CMM verification,Simulated_Improved
+2026-10-02,Stage 1: Material Cutting,240,241,464,16,2,Standard bar reload,Simulated_Improved
+2026-10-02,Stage 2: CNC Machining,240,232,449,31,3,Routine coolant filter check,Simulated_Improved
+2026-10-02,Stage 3: Heat Treatment,225,229,462,18,3,Planned batch transition,Simulated_Improved
+2026-10-02,Stage 4: Grinding & Assembly,225,220,459,21,5,Scheduled wheel dressing,Simulated_Improved
+2026-10-02,Stage 5: Final Inspection,220,218,461,19,3,Scheduled CMM verification,Simulated_Improved
+2026-10-05,Stage 1: Material Cutting,240,236,463,17,2,Standard bar reload,Simulated_Improved
+2026-10-05,Stage 2: CNC Machining,240,223,442,38,4,Scheduled tool index (SMED),Simulated_Improved
+2026-10-05,Stage 3: Heat Treatment,225,222,464,16,4,Planned batch transition,Simulated_Improved
+2026-10-05,Stage 4: Grinding & Assembly,225,219,462,18,5,Quick-lock modular changeover,Simulated_Improved
+2026-10-05,Stage 5: Final Inspection,220,220,462,18,4,Scheduled CMM verification,Simulated_Improved
+2026-10-06,Stage 1: Material Cutting,240,244,467,13,3,Scheduled blade check,Simulated_Improved
+2026-10-06,Stage 2: CNC Machining,240,238,449,31,5,Quick-zero pallet swap,Simulated_Improved
+2026-10-06,Stage 3: Heat Treatment,225,220,460,20,2,Scheduled quench check,Simulated_Improved
+2026-10-06,Stage 4: Grinding & Assembly,225,216,460,20,5,Scheduled wheel dressing,Simulated_Improved
+2026-10-06,Stage 5: Final Inspection,220,214,461,19,4,Scheduled CMM verification,Simulated_Improved
+2026-10-07,Stage 1: Material Cutting,240,242,465,15,3,Standard bar reload,Simulated_Improved
+2026-10-07,Stage 2: CNC Machining,240,226,449,31,4,Scheduled tool index (SMED),Simulated_Improved
+2026-10-07,Stage 3: Heat Treatment,225,221,461,19,3,Scheduled quench check,Simulated_Improved
+2026-10-07,Stage 4: Grinding & Assembly,225,221,458,22,5,Scheduled wheel dressing,Simulated_Improved
+2026-10-07,Stage 5: Final Inspection,220,221,464,16,3,Scheduled CMM verification,Simulated_Improved
+2026-10-08,Stage 1: Material Cutting,240,239,458,22,2,Standard bar reload,Simulated_Improved
+2026-10-08,Stage 2: CNC Machining,240,232,447,33,5,Routine coolant filter check,Simulated_Improved
+2026-10-08,Stage 3: Heat Treatment,225,211,453,27,3,Scheduled quench check,Simulated_Improved
+2026-10-08,Stage 4: Grinding & Assembly,225,214,453,27,4,Scheduled wheel dressing,Simulated_Improved
+2026-10-08,Stage 5: Final Inspection,220,215,461,19,3,Carton replenishment,Simulated_Improved
+2026-10-09,Stage 1: Material Cutting,240,240,464,16,2,Scheduled blade check,Simulated_Improved
+2026-10-09,Stage 2: CNC Machining,240,224,441,39,4,Routine coolant filter check,Simulated_Improved
+2026-10-09,Stage 3: Heat Treatment,225,222,456,24,2,Planned batch transition,Simulated_Improved
+2026-10-09,Stage 4: Grinding & Assembly,225,221,455,25,4,Scheduled wheel dressing,Simulated_Improved
+2026-10-09,Stage 5: Final Inspection,220,219,460,20,3,Scheduled CMM verification,Simulated_Improved
+2026-10-12,Stage 1: Material Cutting,240,242,467,13,2,Scheduled blade check,Simulated_Improved
+2026-10-12,Stage 2: CNC Machining,240,232,440,40,5,Quick-zero pallet swap,Simulated_Improved
+2026-10-12,Stage 3: Heat Treatment,225,221,463,17,3,Planned batch transition,Simulated_Improved
+2026-10-12,Stage 4: Grinding & Assembly,225,209,449,31,4,Quick-lock modular changeover,Simulated_Improved
+2026-10-12,Stage 5: Final Inspection,220,211,459,21,2,Carton replenishment,Simulated_Improved
+2026-10-13,Stage 1: Material Cutting,240,234,458,22,1,Scheduled blade check,Simulated_Improved
+2026-10-13,Stage 2: CNC Machining,240,232,441,39,4,Scheduled tool index (SMED),Simulated_Improved
+2026-10-13,Stage 3: Heat Treatment,225,212,454,26,3,Scheduled quench check,Simulated_Improved
+2026-10-13,Stage 4: Grinding & Assembly,225,213,455,25,4,Scheduled wheel dressing,Simulated_Improved
+2026-10-13,Stage 5: Final Inspection,220,215,461,19,2,Scheduled CMM verification,Simulated_Improved
+2026-10-14,Stage 1: Material Cutting,240,244,468,12,3,Scheduled blade check,Simulated_Improved
+2026-10-14,Stage 2: CNC Machining,240,232,436,44,4,Scheduled tool index (SMED),Simulated_Improved
+2026-10-14,Stage 3: Heat Treatment,225,216,458,22,3,Planned batch transition,Simulated_Improved
+2026-10-14,Stage 4: Grinding & Assembly,225,216,462,18,4,Quick-lock modular changeover,Simulated_Improved
+2026-10-14,Stage 5: Final Inspection,220,214,462,18,2,Carton replenishment,Simulated_Improved
+2026-10-15,Stage 1: Material Cutting,240,240,458,22,3,Scheduled blade check,Simulated_Improved
+2026-10-15,Stage 2: CNC Machining,240,226,443,37,3,Routine coolant filter check,Simulated_Improved
+2026-10-15,Stage 3: Heat Treatment,225,215,454,26,3,Scheduled quench check,Simulated_Improved
+2026-10-15,Stage 4: Grinding & Assembly,225,218,451,29,5,Quick-lock modular changeover,Simulated_Improved
+2026-10-15,Stage 5: Final Inspection,220,215,460,20,3,Scheduled CMM verification,Simulated_Improved
+2026-10-16,Stage 1: Material Cutting,240,238,464,16,2,Scheduled blade check,Simulated_Improved
+2026-10-16,Stage 2: CNC Machining,240,224,445,35,5,Scheduled tool index (SMED),Simulated_Improved
+2026-10-16,Stage 3: Heat Treatment,225,225,460,20,3,Scheduled quench check,Simulated_Improved
+2026-10-16,Stage 4: Grinding & Assembly,225,223,459,21,5,Scheduled wheel dressing,Simulated_Improved
+2026-10-16,Stage 5: Final Inspection,220,220,464,16,4,Scheduled CMM verification,Simulated_Improved
+2026-10-19,Stage 1: Material Cutting,240,244,467,13,2,Scheduled blade check,Simulated_Improved
+2026-10-19,Stage 2: CNC Machining,240,223,437,43,5,Quick-zero pallet swap,Simulated_Improved
+2026-10-19,Stage 3: Heat Treatment,225,217,453,27,2,Scheduled quench check,Simulated_Improved
+2026-10-19,Stage 4: Grinding & Assembly,225,219,450,30,5,Quick-lock modular changeover,Simulated_Improved
+2026-10-19,Stage 5: Final Inspection,220,216,460,20,3,Scheduled CMM verification,Simulated_Improved
+2026-10-20,Stage 1: Material Cutting,240,244,466,14,3,Scheduled blade check,Simulated_Improved
+2026-10-20,Stage 2: CNC Machining,240,234,440,40,4,Quick-zero pallet swap,Simulated_Improved
+2026-10-20,Stage 3: Heat Treatment,225,223,455,25,3,Scheduled quench check,Simulated_Improved
+2026-10-20,Stage 4: Grinding & Assembly,225,215,462,18,4,Quick-lock modular changeover,Simulated_Improved
+2026-10-20,Stage 5: Final Inspection,220,213,465,15,3,Scheduled CMM verification,Simulated_Improved
+2026-10-21,Stage 1: Material Cutting,240,243,461,19,2,Standard bar reload,Simulated_Improved
+2026-10-21,Stage 2: CNC Machining,240,230,450,30,5,Scheduled tool index (SMED),Simulated_Improved
+2026-10-21,Stage 3: Heat Treatment,225,221,464,16,2,Planned batch transition,Simulated_Improved
+2026-10-21,Stage 4: Grinding & Assembly,225,218,448,32,5,Scheduled wheel dressing,Simulated_Improved
+2026-10-21,Stage 5: Final Inspection,220,219,459,21,3,Carton replenishment,Simulated_Improved
+2026-10-22,Stage 1: Material Cutting,240,244,467,13,3,Standard bar reload,Simulated_Improved
+2026-10-22,Stage 2: CNC Machining,240,235,446,34,4,Routine coolant filter check,Simulated_Improved
+2026-10-22,Stage 3: Heat Treatment,225,214,454,26,3,Scheduled quench check,Simulated_Improved
+2026-10-22,Stage 4: Grinding & Assembly,225,214,449,31,4,Quick-lock modular changeover,Simulated_Improved
+2026-10-22,Stage 5: Final Inspection,220,212,465,15,4,Carton replenishment,Simulated_Improved
+2026-10-23,Stage 1: Material Cutting,240,244,461,19,3,Standard bar reload,Simulated_Improved
+2026-10-23,Stage 2: CNC Machining,240,229,440,40,5,Quick-zero pallet swap,Simulated_Improved
+2026-10-23,Stage 3: Heat Treatment,225,226,462,18,4,Scheduled quench check,Simulated_Improved
+2026-10-23,Stage 4: Grinding & Assembly,225,213,451,29,5,Scheduled wheel dressing,Simulated_Improved
+2026-10-23,Stage 5: Final Inspection,220,213,468,12,3,Carton replenishment,Simulated_Improved
+2026-10-26,Stage 1: Material Cutting,240,241,458,22,2,Scheduled blade check,Simulated_Improved
+2026-10-26,Stage 2: CNC Machining,240,224,442,38,3,Quick-zero pallet swap,Simulated_Improved
+2026-10-26,Stage 3: Heat Treatment,225,223,457,23,3,Planned batch transition,Simulated_Improved
+2026-10-26,Stage 4: Grinding & Assembly,225,211,453,27,5,Quick-lock modular changeover,Simulated_Improved
+2026-10-26,Stage 5: Final Inspection,220,213,462,18,4,Scheduled CMM verification,Simulated_Improved
+2026-10-27,Stage 1: Material Cutting,240,244,467,13,3,Standard bar reload,Simulated_Improved
+2026-10-27,Stage 2: CNC Machining,240,223,436,44,4,Routine coolant filter check,Simulated_Improved
+2026-10-27,Stage 3: Heat Treatment,225,219,453,27,2,Planned batch transition,Simulated_Improved
+2026-10-27,Stage 4: Grinding & Assembly,225,219,462,18,5,Scheduled wheel dressing,Simulated_Improved
+2026-10-27,Stage 5: Final Inspection,220,217,461,19,3,Scheduled CMM verification,Simulated_Improved
+2026-10-28,Stage 1: Material Cutting,240,243,466,14,2,Standard bar reload,Simulated_Improved
+2026-10-28,Stage 2: CNC Machining,240,231,445,35,5,Scheduled tool index (SMED),Simulated_Improved
+2026-10-28,Stage 3: Heat Treatment,225,211,452,28,3,Planned batch transition,Simulated_Improved
+2026-10-28,Stage 4: Grinding & Assembly,225,215,454,26,4,Scheduled wheel dressing,Simulated_Improved
+2026-10-28,Stage 5: Final Inspection,220,214,467,13,2,Carton replenishment,Simulated_Improved
+2026-10-29,Stage 1: Material Cutting,240,244,466,14,2,Scheduled blade check,Simulated_Improved
+2026-10-29,Stage 2: CNC Machining,240,231,436,44,4,Routine coolant filter check,Simulated_Improved
+2026-10-29,Stage 3: Heat Treatment,225,224,454,26,4,Planned batch transition,Simulated_Improved
+2026-10-29,Stage 4: Grinding & Assembly,225,212,450,30,5,Scheduled wheel dressing,Simulated_Improved
+2026-10-29,Stage 5: Final Inspection,220,213,459,21,3,Scheduled CMM verification,Simulated_Improved
+2026-10-30,Stage 1: Material Cutting,240,235,463,17,3,Standard bar reload,Simulated_Improved
+2026-10-30,Stage 2: CNC Machining,240,228,451,29,5,Quick-zero pallet swap,Simulated_Improved
+2026-10-30,Stage 3: Heat Treatment,225,217,464,16,3,Planned batch transition,Simulated_Improved
+2026-10-30,Stage 4: Grinding & Assembly,225,218,455,25,5,Scheduled wheel dressing,Simulated_Improved
+2026-10-30,Stage 5: Final Inspection,220,219,461,19,3,Scheduled CMM verification,Simulated_Improved

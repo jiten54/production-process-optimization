@@ -1,0 +1,111 @@
+production_date,production_stage,planned_quantity,actual_quantity,processing_time_min,downtime_min,rejected_units,primary_downtime_cause,scenario
+2026-10-01,Stage 1: Material Cutting,240,227,456,24,4,Blade tension check,Baseline
+2026-10-01,Stage 2: CNC Machining,240,193,400,80,7,Unplanned tool breakage & offset,Baseline
+2026-10-01,Stage 3: Heat Treatment,220,189,446,34,3,Upstream WIP starvation,Baseline
+2026-10-01,Stage 4: Grinding & Assembly,220,194,430,50,11,Manual fixture changeover,Baseline
+2026-10-01,Stage 5: Final Inspection,210,185,459,21,5,Pressure test rig purge,Baseline
+2026-10-02,Stage 1: Material Cutting,240,226,453,27,2,Coolant top-up,Baseline
+2026-10-02,Stage 2: CNC Machining,240,192,399,81,9,Unplanned tool breakage & offset,Baseline
+2026-10-02,Stage 3: Heat Treatment,220,189,435,45,3,Upstream WIP starvation,Baseline
+2026-10-02,Stage 4: Grinding & Assembly,220,189,432,48,11,Manual fixture changeover,Baseline
+2026-10-02,Stage 5: Final Inspection,210,184,452,28,4,CMM probe recalibration,Baseline
+2026-10-05,Stage 1: Material Cutting,240,234,450,30,2,Blade tension check,Baseline
+2026-10-05,Stage 2: CNC Machining,240,178,366,114,6,Unplanned tool breakage & offset,Baseline
+2026-10-05,Stage 3: Heat Treatment,220,174,441,39,3,Batch furnace soak wait,Baseline
+2026-10-05,Stage 4: Grinding & Assembly,220,176,430,50,11,Wheel dressing & bore chatter,Baseline
+2026-10-05,Stage 5: Final Inspection,210,173,455,25,4,Packaging label change,Baseline
+2026-10-06,Stage 1: Material Cutting,240,234,452,28,3,Blade tension check,Baseline
+2026-10-06,Stage 2: CNC Machining,240,197,400,80,9,Chip conveyor jam,Baseline
+2026-10-06,Stage 3: Heat Treatment,220,196,441,39,4,Batch furnace soak wait,Baseline
+2026-10-06,Stage 4: Grinding & Assembly,220,188,431,49,10,Seal press alignment stop,Baseline
+2026-10-06,Stage 5: Final Inspection,210,185,453,27,3,Pressure test rig purge,Baseline
+2026-10-07,Stage 1: Material Cutting,240,229,459,21,3,Coolant top-up,Baseline
+2026-10-07,Stage 2: CNC Machining,240,177,384,96,8,Chip conveyor jam,Baseline
+2026-10-07,Stage 3: Heat Treatment,220,177,434,46,3,Batch furnace soak wait,Baseline
+2026-10-07,Stage 4: Grinding & Assembly,220,176,429,51,10,Seal press alignment stop,Baseline
+2026-10-07,Stage 5: Final Inspection,210,173,465,15,3,CMM probe recalibration,Baseline
+2026-10-08,Stage 1: Material Cutting,240,227,448,32,3,Blade tension check,Baseline
+2026-10-08,Stage 2: CNC Machining,240,191,397,83,8,Chip conveyor jam,Baseline
+2026-10-08,Stage 3: Heat Treatment,220,188,435,45,4,Upstream WIP starvation,Baseline
+2026-10-08,Stage 4: Grinding & Assembly,220,188,432,48,12,Manual fixture changeover,Baseline
+2026-10-08,Stage 5: Final Inspection,210,184,453,27,3,Packaging label change,Baseline
+2026-10-09,Stage 1: Material Cutting,240,243,460,20,2,Blade tension check,Baseline
+2026-10-09,Stage 2: CNC Machining,240,184,380,100,8,Unplanned tool breakage & offset,Baseline
+2026-10-09,Stage 3: Heat Treatment,220,179,438,42,2,Thermocouple calibration,Baseline
+2026-10-09,Stage 4: Grinding & Assembly,220,180,420,60,10,Wheel dressing & bore chatter,Baseline
+2026-10-09,Stage 5: Final Inspection,210,173,454,26,4,Pressure test rig purge,Baseline
+2026-10-12,Stage 1: Material Cutting,240,238,456,24,3,Coolant top-up,Baseline
+2026-10-12,Stage 2: CNC Machining,240,181,391,89,7,Chip conveyor jam,Baseline
+2026-10-12,Stage 3: Heat Treatment,220,179,443,37,3,Batch furnace soak wait,Baseline
+2026-10-12,Stage 4: Grinding & Assembly,220,183,410,70,10,Seal press alignment stop,Baseline
+2026-10-12,Stage 5: Final Inspection,210,176,451,29,3,CMM probe recalibration,Baseline
+2026-10-13,Stage 1: Material Cutting,240,232,453,27,3,Blade tension check,Baseline
+2026-10-13,Stage 2: CNC Machining,240,181,371,109,7,Manual chuck re-zeroing,Baseline
+2026-10-13,Stage 3: Heat Treatment,220,176,452,28,2,Batch furnace soak wait,Baseline
+2026-10-13,Stage 4: Grinding & Assembly,220,182,417,63,13,Manual fixture changeover,Baseline
+2026-10-13,Stage 5: Final Inspection,210,173,461,19,4,Pressure test rig purge,Baseline
+2026-10-14,Stage 1: Material Cutting,240,230,457,23,3,Blade tension check,Baseline
+2026-10-14,Stage 2: CNC Machining,240,189,382,98,6,Manual chuck re-zeroing,Baseline
+2026-10-14,Stage 3: Heat Treatment,220,191,452,28,3,Upstream WIP starvation,Baseline
+2026-10-14,Stage 4: Grinding & Assembly,220,180,408,72,11,Manual fixture changeover,Baseline
+2026-10-14,Stage 5: Final Inspection,210,176,457,23,3,Packaging label change,Baseline
+2026-10-15,Stage 1: Material Cutting,240,238,452,28,3,Bar stock reload,Baseline
+2026-10-15,Stage 2: CNC Machining,240,180,390,90,7,Manual chuck re-zeroing,Baseline
+2026-10-15,Stage 3: Heat Treatment,220,175,437,43,2,Batch furnace soak wait,Baseline
+2026-10-15,Stage 4: Grinding & Assembly,220,177,406,74,10,Seal press alignment stop,Baseline
+2026-10-15,Stage 5: Final Inspection,210,173,465,15,3,Packaging label change,Baseline
+2026-10-16,Stage 1: Material Cutting,240,230,449,31,3,Bar stock reload,Baseline
+2026-10-16,Stage 2: CNC Machining,240,190,401,79,6,Unplanned tool breakage & offset,Baseline
+2026-10-16,Stage 3: Heat Treatment,220,187,439,41,4,Batch furnace soak wait,Baseline
+2026-10-16,Stage 4: Grinding & Assembly,220,189,427,53,13,Manual fixture changeover,Baseline
+2026-10-16,Stage 5: Final Inspection,210,182,463,17,3,Packaging label change,Baseline
+2026-10-19,Stage 1: Material Cutting,240,236,450,30,3,Bar stock reload,Baseline
+2026-10-19,Stage 2: CNC Machining,240,177,367,113,8,Chip conveyor jam,Baseline
+2026-10-19,Stage 3: Heat Treatment,220,174,441,39,3,Batch furnace soak wait,Baseline
+2026-10-19,Stage 4: Grinding & Assembly,220,174,406,74,11,Wheel dressing & bore chatter,Baseline
+2026-10-19,Stage 5: Final Inspection,210,171,454,26,4,Packaging label change,Baseline
+2026-10-20,Stage 1: Material Cutting,240,233,452,28,4,Coolant top-up,Baseline
+2026-10-20,Stage 2: CNC Machining,240,174,364,116,6,Unplanned tool breakage & offset,Baseline
+2026-10-20,Stage 3: Heat Treatment,220,173,439,41,4,Batch furnace soak wait,Baseline
+2026-10-20,Stage 4: Grinding & Assembly,220,174,428,52,10,Manual fixture changeover,Baseline
+2026-10-20,Stage 5: Final Inspection,210,170,461,19,3,Pressure test rig purge,Baseline
+2026-10-21,Stage 1: Material Cutting,240,231,457,23,2,Blade tension check,Baseline
+2026-10-21,Stage 2: CNC Machining,240,182,379,101,8,Manual chuck re-zeroing,Baseline
+2026-10-21,Stage 3: Heat Treatment,220,179,437,43,3,Thermocouple calibration,Baseline
+2026-10-21,Stage 4: Grinding & Assembly,220,181,418,62,13,Wheel dressing & bore chatter,Baseline
+2026-10-21,Stage 5: Final Inspection,210,174,461,19,4,CMM probe recalibration,Baseline
+2026-10-22,Stage 1: Material Cutting,240,244,464,16,3,Bar stock reload,Baseline
+2026-10-22,Stage 2: CNC Machining,240,190,387,93,8,Manual chuck re-zeroing,Baseline
+2026-10-22,Stage 3: Heat Treatment,220,186,449,31,3,Batch furnace soak wait,Baseline
+2026-10-22,Stage 4: Grinding & Assembly,220,187,416,64,12,Wheel dressing & bore chatter,Baseline
+2026-10-22,Stage 5: Final Inspection,210,183,456,24,3,CMM probe recalibration,Baseline
+2026-10-23,Stage 1: Material Cutting,240,229,453,27,2,Bar stock reload,Baseline
+2026-10-23,Stage 2: CNC Machining,240,182,388,92,8,Chip conveyor jam,Baseline
+2026-10-23,Stage 3: Heat Treatment,220,181,451,29,4,Thermocouple calibration,Baseline
+2026-10-23,Stage 4: Grinding & Assembly,220,184,428,52,12,Seal press alignment stop,Baseline
+2026-10-23,Stage 5: Final Inspection,210,177,455,25,4,Packaging label change,Baseline
+2026-10-26,Stage 1: Material Cutting,240,225,448,32,3,Coolant top-up,Baseline
+2026-10-26,Stage 2: CNC Machining,240,169,367,113,7,Chip conveyor jam,Baseline
+2026-10-26,Stage 3: Heat Treatment,220,168,443,37,2,Batch furnace soak wait,Baseline
+2026-10-26,Stage 4: Grinding & Assembly,220,174,429,51,10,Wheel dressing & bore chatter,Baseline
+2026-10-26,Stage 5: Final Inspection,210,167,454,26,3,CMM probe recalibration,Baseline
+2026-10-27,Stage 1: Material Cutting,240,234,451,29,2,Bar stock reload,Baseline
+2026-10-27,Stage 2: CNC Machining,240,178,370,110,6,Unplanned tool breakage & offset,Baseline
+2026-10-27,Stage 3: Heat Treatment,220,175,449,31,3,Batch furnace soak wait,Baseline
+2026-10-27,Stage 4: Grinding & Assembly,220,176,417,63,10,Manual fixture changeover,Baseline
+2026-10-27,Stage 5: Final Inspection,210,169,462,18,3,CMM probe recalibration,Baseline
+2026-10-28,Stage 1: Material Cutting,240,224,450,30,3,Bar stock reload,Baseline
+2026-10-28,Stage 2: CNC Machining,240,196,391,89,8,Chip conveyor jam,Baseline
+2026-10-28,Stage 3: Heat Treatment,220,196,440,40,3,Batch furnace soak wait,Baseline
+2026-10-28,Stage 4: Grinding & Assembly,220,187,417,63,11,Manual fixture changeover,Baseline
+2026-10-28,Stage 5: Final Inspection,210,181,464,16,4,Pressure test rig purge,Baseline
+2026-10-29,Stage 1: Material Cutting,240,237,451,29,4,Blade tension check,Baseline
+2026-10-29,Stage 2: CNC Machining,240,182,382,98,8,Manual chuck re-zeroing,Baseline
+2026-10-29,Stage 3: Heat Treatment,220,179,443,37,4,Upstream WIP starvation,Baseline
+2026-10-29,Stage 4: Grinding & Assembly,220,182,421,59,10,Seal press alignment stop,Baseline
+2026-10-29,Stage 5: Final Inspection,210,176,455,25,3,Pressure test rig purge,Baseline
+2026-10-30,Stage 1: Material Cutting,240,227,456,24,4,Coolant top-up,Baseline
+2026-10-30,Stage 2: CNC Machining,240,167,364,116,7,Manual chuck re-zeroing,Baseline
+2026-10-30,Stage 3: Heat Treatment,220,168,445,35,2,Upstream WIP starvation,Baseline
+2026-10-30,Stage 4: Grinding & Assembly,220,172,405,75,12,Wheel dressing & bore chatter,Baseline
+2026-10-30,Stage 5: Final Inspection,210,167,465,15,3,CMM probe recalibration,Baseline

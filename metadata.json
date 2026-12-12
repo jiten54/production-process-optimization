@@ -1,0 +1,6 @@
+{
+  "name": "LinePulse Operations Analysis",
+  "description": "Simulated manufacturing process optimization, bottleneck identification, and efficiency analysis dashboard with Python, Pandas, and Matplotlib deliverables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
